@@ -57,3 +57,30 @@ The names and the automatic comments come from `tools/anotaciones.py`, each
 with the routine where it is read; `tools/anota.py` writes them into the
 notes. The per-type handlers are named on their own from the two dispatch
 tables, and the bank 0 trampolines after the routine they call.
+
+## Code shared with other Konami cartridges
+
+This disassembly has been compared, instruction by instruction, with
+every other Konami one in the series. A block counts when the same
+instructions, at least six of them from a label to its `ret` or its
+unconditional jump, are in both cartridges; the addresses are left
+aside, because they change from one cartridge to the next. Of the
+other 57, **38** have at least one block in common with this one;
+these are the ones that share the most:
+
+| Cartridge | Blocks | Instructions | For example (here = there) |
+|---|---:|---:|---|
+| [Hinotori](https://antxiko.github.io/Hinotori-disassembly/) | 54 | 886 | `copia_logica` (p00:5011) = `lmmm` |
+| [King Kong 2: Yomigaeru Densetsu](https://antxiko.github.io/KingKong2-disassembly/) | 54 | 853 | `copia_logica` (p00:5011) = `lmmm` |
+| [Vampire Killer](https://antxiko.github.io/VampireKiller-disassembly/) | 40 | 672 | `copia_logica` (p00:5011) = `copia_con_operacion` |
+| [Ganbare Goemon! Karakuri Dōchū](https://antxiko.github.io/GanbareGoemon-disassembly/) | 38 | 638 | `copia_logica` (p00:5011) = `lmmm` |
+| [The Treasure of Usas](https://antxiko.github.io/TreasureOfUsas-disassembly/) | 35 | 572 | `copia_logica` (p00:5011) = `copia_con_operacion` |
+| [The Pro Yakyuu Gekitotsu Pennant Race](https://antxiko.github.io/PennantRace-disassembly/) | 29 | 442 | `copia_logica` (p00:5011) |
+| [Konami’s Game Master 2](https://antxiko.github.io/GameMaster2-disassembly/) | 26 | 428 | `copia_logica` (p00:5011) = `vdp_lmmm` |
+| [Hai no Majutsushi - Mahjong 2](https://antxiko.github.io/Majutsushi-disassembly/) | 21 | 221 | `patrones_con_destino` (p00:4DCF) = `vuelca_lista_vram` |
+| [Gekitotsu Pennant Race 2](https://antxiko.github.io/PennantRace2-disassembly/) | 18 | 259 | `rellena` (p00:4F91) = `borra_bloque_vram` |
+| [Q*bert](https://antxiko.github.io/Qbert-disassembly/) | 16 | 237 | `mezclador` (p04:64F2) = `pon_el_mezclador` |
+
+The whole matrix, the 58 cartridges against each other, is on
+[The routines](https://antxiko.github.io/MSX-disassembly-database/THE-ROUTINES.html) in the series database, along
+with the method and the program that measures it.
