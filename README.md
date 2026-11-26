@@ -29,7 +29,7 @@ piece of work.
 
 The cartridge image is not distributed. Put yours in the root as
 `metalgear.rom` (sha256 `d16fff4a...`) and run `make`. Details in
-[GETTING-STARTED](docs/GETTING-STARTED.md).
+[GETTING-STARTED](docs/UNDER-THE-HOOD.md).
 
 ## Legal
 

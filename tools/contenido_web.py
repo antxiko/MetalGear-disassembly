@@ -88,100 +88,6 @@ PORTADA = {
     ),
 }
 
-HALLAZGOS = {
-    "es": [
-        ("Cinco claves en la pausa",
-         "<p>Con F1 se para el juego y se puede teclear (tabla en "
-         "<code>p06:BEF1</code>, se comprueban al seguir, <code>p06:BF2F</code>): "
-         "<b>DS 4</b> da una estrella m&aacute;s de CLASS, <b>ANTA WA ERAI</b> "
-         "tres, <b>INTRUDER</b> pone la munici&oacute;n a 999, <b>ISOLATION</b> "
-         "las raciones a 999 y <b>HIRAKE GOMA</b> da las ocho tarjetas.</p>"
-         "<p>Le&iacute;do en el c&oacute;digo.</p>"),
-        ("Las teclas de funci&oacute;n",
-         "<p>F1 pausa, F2 armas, F3 equipo y F4 transceptor "
-         "(<code>p01:6F94</code>). En la pausa, F4 carga y F5 graba la partida "
-         "en cinta, con un nombre de 6 letras y una suma de control "
-         "(<code>p15:B948</code>). Tras GAME OVER, F5 sigue desde el "
-         "&uacute;ltimo de 31 puntos de control (<code>p06:BE64</code>).</p>"
-         "<p>Le&iacute;do en el c&oacute;digo.</p>"),
-        ("Metal Gear solo cae en orden",
-         "<p>Las 16 P.BOMB tienen que darle en el orden de "
-         "<code>p02:8D3B</code>, a un lado o al otro de su X. Entonces empieza "
-         "una cuenta atr&aacute;s desde 3000 (<code>p01:757B</code>), y salir "
-         "por arriba de la sala 0xE2 lleva al final "
-         "(<code>p01:643A</code>).</p><p>Le&iacute;do en el c&oacute;digo.</p>"),
-        ("Lo que hace cada objeto",
-         "<p>GOGGL deja ver los rayos (<code>p15:BF22</code>) y LIGHT quita la "
-         "oscuridad (<code>p00:4ACB</code>); DETEC marca las minas "
-         "(<code>p03:AF9C</code>); MASK protege del gas en 9 salas "
-         "(<code>p02:8C05</code>); ARMOR reduce a la mitad el da&ntilde;o de "
-         "algunos tipos (<code>p02:8A05</code>); ANTID quita el veneno del "
-         "escorpi&oacute;n (<code>p01:7FAB</code>); PARAC salva en las "
-         "trampillas (<code>p02:93BF</code>); dentro de la BOX y quieto, los "
-         "guardias no ven a Snake (<code>p02:974F</code>); SCOPE pone el "
-         "TELESCOPE MODE (<code>p01:7FDD</code>).</p><p>Le&iacute;do en el "
-         "c&oacute;digo.</p>"),
-        ("El disparo se oye",
-         "<p>Sin SILENCER, disparar da la alarma y trae refuerzos "
-         "(<code>p02:804F</code>), salvo en 55 salas (<code>p02:806C</code>).</p>"
-         "<p>Le&iacute;do en el c&oacute;digo.</p>"),
-        ("Puertas",
-         "<p>Las de las clases 2 a 9 piden su tarjeta, de CARD1 a CARD8, "
-         "elegida (<code>p01:794D</code>). Otras se abren a pu&ntilde;etazos "
-         "(40 golpes, <code>p01:79E9</code>) o con la P.BOMB "
-         "(<code>p01:7973</code>).</p><p>Le&iacute;do en el c&oacute;digo.</p>"),
-        ("El transceptor",
-         "<p>Siete frecuencias, de 120.13 a 120.91 (<code>p00:490C</code>). "
-         "Algunas llamadas solo se oyen enviando (SEND) o con ciertas "
-         "condiciones (<code>p01:6A88</code>).</p><p>Le&iacute;do en el "
-         "c&oacute;digo.</p>"),
-    ],
-    "en": [
-        ("Five passwords in the pause",
-         "<p>F1 stops the game and you can type (table at "
-         "<code>p06:BEF1</code>, checked on resuming, <code>p06:BF2F</code>): "
-         "<b>DS 4</b> gives one more CLASS star, <b>ANTA WA ERAI</b> three, "
-         "<b>INTRUDER</b> sets the ammunition to 999, <b>ISOLATION</b> the "
-         "rations to 999 and <b>HIRAKE GOMA</b> gives all eight cards.</p>"
-         "<p>Read in the code.</p>"),
-        ("The function keys",
-         "<p>F1 pause, F2 weapons, F3 equipment and F4 transceiver "
-         "(<code>p01:6F94</code>). In the pause, F4 loads and F5 saves the game "
-         "on tape, with a 6-letter name and a checksum "
-         "(<code>p15:B948</code>). After GAME OVER, F5 goes on from the last "
-         "of 31 checkpoints (<code>p06:BE64</code>).</p><p>Read in the "
-         "code.</p>"),
-        ("Metal Gear only falls in order",
-         "<p>The 16 P.BOMBs have to hit it in the order of "
-         "<code>p02:8D3B</code>, on one side or the other of its X. Then a "
-         "countdown from 3000 starts (<code>p01:757B</code>), and leaving room "
-         "0xE2 at the top leads to the ending (<code>p01:643A</code>).</p>"
-         "<p>Read in the code.</p>"),
-        ("What each item does",
-         "<p>GOGGL shows the beams (<code>p15:BF22</code>) and LIGHT removes "
-         "the darkness (<code>p00:4ACB</code>); DETEC marks the mines "
-         "(<code>p03:AF9C</code>); MASK protects from the gas in 9 rooms "
-         "(<code>p02:8C05</code>); ARMOR halves the damage of some types "
-         "(<code>p02:8A05</code>); ANTID cures the scorpion's poison "
-         "(<code>p01:7FAB</code>); PARAC saves you at the trapdoors "
-         "(<code>p02:93BF</code>); inside the BOX and still, the guards do not "
-         "see Snake (<code>p02:974F</code>); SCOPE turns on TELESCOPE MODE "
-         "(<code>p01:7FDD</code>).</p><p>Read in the code.</p>"),
-        ("The shot is heard",
-         "<p>Without the SILENCER, firing raises the alarm and brings "
-         "reinforcements (<code>p02:804F</code>), except in 55 rooms "
-         "(<code>p02:806C</code>).</p><p>Read in the code.</p>"),
-        ("Doors",
-         "<p>Those of classes 2 to 9 want their card, CARD1 to CARD8, selected "
-         "(<code>p01:794D</code>). Others open with punches (40 hits, "
-         "<code>p01:79E9</code>) or with the P.BOMB (<code>p01:7973</code>).</p>"
-         "<p>Read in the code.</p>"),
-        ("The transceiver",
-         "<p>Seven frequencies, from 120.13 to 120.91 (<code>p00:490C</code>). "
-         "Some calls are only heard while sending (SEND) or under certain "
-         "conditions (<code>p01:6A88</code>).</p><p>Read in the code.</p>"),
-    ],
-}
 
 # (imagen, pie en castellano, pie en ingles). El logotipo de la cabecera es
 # LOGOTIPO: el titulo que pinta el cartucho, no un montaje.
@@ -227,3 +133,46 @@ GALERIA = [
      "The transceiver (<code>p01:6912</code>): the frame and portrait from "
      "bank 15, on 120.85. Not yet checked against the VRAM."),
 ]
+ESTILO = '\n:root{--tinta:#cfd0d4;--suave:#83868f;--fondo:#000;--panel:#0c0e13;--linea:#23262e;\n  --rojo:#ff897d;--cyan:#65dbef;--verde:#3eb849;--oro:#ded087}\n@media (prefers-color-scheme:light){:root{--tinta:#191a1e;--suave:#5a5d66;--fondo:#e9e7e1;\n  --panel:#f7f6f2;--linea:#d0cdc5;--rojo:#b23f34;--cyan:#1c6b7c;--verde:#2b7734;--oro:#8a7420}}\n:root[data-theme="dark"]{--tinta:#cfd0d4;--suave:#83868f;--fondo:#000;--panel:#0c0e13;\n  --linea:#23262e;--rojo:#ff897d;--cyan:#65dbef;--verde:#3eb849;--oro:#ded087}\n:root[data-theme="light"]{--tinta:#191a1e;--suave:#5a5d66;--fondo:#e9e7e1;--panel:#f7f6f2;\n  --linea:#d0cdc5;--rojo:#b23f34;--cyan:#1c6b7c;--verde:#2b7734;--oro:#8a7420}\n*{box-sizing:border-box}\nbody{margin:0;background:var(--fondo);color:var(--tinta);padding:0 1.25rem 6rem;\n  font:15px/1.7 ui-monospace,"SF Mono",Menlo,Consolas,monospace}\n.w{max-width:1120px;margin:0 auto}\n.n{max-width:68ch}\nh1,h2,h3,h4{font-weight:400;text-wrap:balance}\na{color:var(--cyan)}\nimg{image-rendering:pixelated;max-width:100%;height:auto;display:block}\nheader.top{display:flex;flex-direction:column;align-items:center;gap:1.5rem;\n  padding:4rem 0 2rem;text-align:center}\nheader.top img{width:min(100%,642px)}\n.claim{max-width:60ch;color:var(--suave);font-size:1.05rem}\n.claim b{color:var(--tinta);font-weight:400}\n.ficha{display:flex;flex-wrap:wrap;justify-content:center;gap:0 1.5rem;width:100%;\n  font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--suave);\n  border-top:1px solid var(--linea);border-bottom:1px solid var(--linea);padding:.85rem 0}\n.ficha b{color:var(--rojo);font-weight:400}\nnav{display:flex;flex-wrap:wrap;gap:1.25rem;justify-content:center;padding:1.25rem 0;\n  font-size:12px;letter-spacing:.08em;text-transform:uppercase}\nnav a{color:var(--suave);text-decoration:none;border-bottom:1px solid transparent}\nnav a:hover,nav a:focus{color:var(--tinta);border-bottom-color:var(--rojo)}\nnav.docs{border-top:1px solid var(--linea);border-bottom:1px solid var(--linea);\n  margin-bottom:1rem}\nsection{margin-top:4.5rem;scroll-margin-top:1rem}\nsection>h2{font-size:1rem;letter-spacing:.1em;text-transform:uppercase;\n  border-left:3px solid var(--rojo);padding-left:.9rem;margin:0 0 1.5rem}\n.cifras{display:grid;gap:1px;background:var(--linea);border:1px solid var(--linea);\n  grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}\n.cifra{background:var(--panel);padding:1.1rem}\n.cifra b{display:block;font-size:1.7rem;color:var(--oro);font-weight:400;\n  font-variant-numeric:tabular-nums;line-height:1.2}\n.cifra span{font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--suave)}\n.hall{border-top:1px solid var(--linea);padding-top:1.75rem;margin-top:2.5rem}\n.hall:first-of-type{border-top:0;padding-top:0;margin-top:0}\n.hall h3{margin:0 0 .75rem;font-size:1.15rem;color:var(--rojo)}\n.hall h4{color:var(--oro);margin:1.5rem 0 .5rem;font-size:.95rem}\n.hall p{margin:0 0 1rem}\npre.asm{background:var(--panel);border-left:2px solid var(--verde);margin:1.25rem 0;\n  padding:1rem 1.1rem;overflow-x:auto;font-size:13px;line-height:1.6;color:var(--tinta)}\n.par{display:grid;gap:1.25rem;grid-template-columns:1fr}\n@media(min-width:820px){.par{grid-template-columns:1fr 1fr}}\n.par figure{margin:0}\ntable{border-collapse:collapse;width:100%;margin:1.25rem 0;font-size:13px;display:block;\n  overflow-x:auto}\nth,td{text-align:left;padding:.5rem .75rem;border-bottom:1px solid var(--linea)}\nth{color:var(--suave);font-weight:400;font-size:11px;letter-spacing:.07em;text-transform:uppercase}\ntd.num{font-variant-numeric:tabular-nums;color:var(--oro)}\n.nivel{margin-top:2rem}\n.nivel h3{margin:0 0 .9rem;font-size:.95rem;letter-spacing:.06em;text-transform:uppercase}\n.nivel em{color:var(--cyan);font-style:normal}\n.sep{color:var(--suave);margin:0 .6rem}\n.rejilla{display:grid;gap:.9rem;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}\n.rejilla figure{margin:0;background:var(--panel);box-shadow:0 0 0 1px var(--linea)}\n.rejilla figcaption{display:flex;justify-content:space-between;padding:.45rem .65rem;\n  font-size:11px;color:var(--suave);border-top:1px solid var(--linea)}\n.dir{font-variant-numeric:tabular-nums;color:var(--verde)}\nfooter{margin-top:5rem;padding-top:1.5rem;border-top:1px solid var(--linea);\n  color:var(--suave);font-size:12px}\n\n/* Aviso de trabajo en curso: tiene que verse antes que las cifras, porque un\n   100% mal leido hace mas dano que no ponerlo. */\n.aviso{background:#3a2a10;border-left:3px solid var(--oro);margin:1.5rem auto;\n  padding:1rem 1.2rem;max-width:900px;border-radius:4px}\n.aviso p{margin:0;color:var(--tinta);font-size:15px;line-height:1.65}\n.galeria{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));\n  gap:1.5rem;margin:1.5rem 0}\n.galeria figure{margin:0}\n.galeria img{width:100%;height:auto;image-rendering:pixelated;\n  border:1px solid var(--linea);border-radius:3px}\n.galeria figcaption{color:var(--suave);font-size:13px;margin-top:.5rem}\naudio{display:block;width:100%;max-width:640px;margin:.75rem 0 1.5rem}\n'
+
+EDITOR = 'Konami'
+
+# La portada: las cifras y el pie tal como estaban
+for _i, _c in {'es': ([('100 %', 'del binario explicado'), ('2.190', 'rutinas con nombre'), ('46,8 %', 'del listado comentado'), ('35.620', 'bytes de código'), ('95.452', 'bytes de datos'), ('0', 'bytes sin identificar')], 'El cartucho en cifras', 'Esto es trabajo de documentación y preservación: el código y los gráficos siguen siendo de sus autores y de Konami, y la imagen del cartucho no se distribuye.'), 'en': ([('100%', 'of the binary explained'), ('2,190', 'named routines'), ('46.8%', 'of the listing commented'), ('35,620', 'bytes of code'), ('95,452', 'bytes of data'), ('0', 'bytes unidentified')], 'The cartridge in numbers', 'This is documentation and preservation work: the code and artwork still belong to their authors and to Konami, and the cartridge image is not distributed.')}.items():
+    PORTADA[_i]["cifras"] = _c[0]
+    PORTADA[_i]["h_num"] = _c[1]
+    PORTADA[_i]["pie_leg"] = _c[2]
+
+PAGINAS = [
+    [('THE-GAME.html', 'EL-JUEGO.html', 'The game', 'El juego',
+      'what the game is and how it plays',
+      'qu&eacute; es el juego y c&oacute;mo se juega'),
+     ('THE-TEXTS.html', 'LOS-TEXTOS.html', 'The texts', 'Los textos',
+      'metal Gear came out in Japan in 1987 (RC-750) and Konami later made the English version, which is the one in the listing',
+      'metal Gear sali&#243; en Jap&#243;n en 1987 (RC-750) y Konami hizo despu&#233;s la versi&#243;n inglesa, que es la del listado'),
+     ('THE-PICTURES.html', 'LAS-IMAGENES.html', 'What the cartridge draws', 'Lo que el cartucho dibuja',
+      'every picture drawn from the ROM, with its caption',
+      'todas las im&aacute;genes dibujadas desde la ROM, con su pie'),
+     ('THE-MUSIC.html', 'LA-MUSICA.html', 'The music', 'La m&#250;sica',
+      'the tunes, from its own sound engine',
+      'las m&uacute;sicas, de su propio motor de sonido')],
+    [('CURIOSITIES.html', 'CURIOSIDADES.html', 'Curiosities', 'Curiosidades',
+      'what turned up when taking it apart, and what is still open',
+      'lo que apareci&oacute; al desmontarlo y lo que queda abierto')],
+    [('UNDER-THE-HOOD.html', 'POR-DENTRO.html', 'Under the hood', 'Por dentro',
+      'getting started, the cartridge and the code',
+      'empezar, el cartucho y el c&oacute;digo')],
+]
+
+VIEJAS = {
+    'FINDINGS.html': 'CURIOSITIES.html',
+    'HALLAZGOS.html': 'CURIOSIDADES.html',
+    'GETTING-STARTED.html': 'UNDER-THE-HOOD.html',
+    'EMPEZAR.html': 'POR-DENTRO.html',
+    'OPEN-QUESTIONS.html': 'CURIOSITIES.html',
+    'PREGUNTAS-ABIERTAS.html': 'CURIOSIDADES.html',
+    'THE-CARTRIDGE.html': 'UNDER-THE-HOOD.html',
+    'EL-CARTUCHO.html': 'POR-DENTRO.html',
+    'THE-CODE.html': 'UNDER-THE-HOOD.html',
+    'EL-CODIGO.html': 'POR-DENTRO.html',
+}

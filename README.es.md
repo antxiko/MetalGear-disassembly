@@ -29,7 +29,7 @@ Gracias, Manuel, por un trabajo estupendo.
 
 La imagen del cartucho no se distribuye. Pon la tuya en la raíz como
 `metalgear.rom` (sha256 `d16fff4a...`) y ejecuta `make`. El detalle, en
-[EMPEZAR](docs/es/EMPEZAR.md).
+[EMPEZAR](docs/es/POR-DENTRO.md).
 
 ## Legal
 
